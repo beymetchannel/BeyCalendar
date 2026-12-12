@@ -4898,22 +4898,6 @@
     {
         "date": "2026年\n12月13日",
         "time": "13：30",
-        "name": "おもちゃのダイコクヤ 高柳本店",
-        "location": "",
-        "type": "G3大会（レギュラー/6～12歳限定）",
-        "fee": "",
-        "capacity": "定員数 32名",
-        "eligibility": "",
-        "address": "三重県伊勢市曽祢1-12-19",
-        "tel": "0596-28-3460",
-        "entry": "",
-        "detailTitle": "お知らせ",
-        "details": "参加受付は当日13時30分より行います。受付が終わり次第開始いたしますので、受付時間に遅れないよう、ご来店ください。",
-        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=55400"
-    },
-    {
-        "date": "2026年\n12月13日",
-        "time": "13：30",
         "name": "ドラゴン杯①",
         "location": "伊部公民館・リフレセンター",
         "type": "S1イベント",
@@ -4926,6 +4910,22 @@
         "detailTitle": "参加方法",
         "details": "LINEまたはGMAIL：ryubey2468@gmail.com",
         "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=57580"
+    },
+    {
+        "date": "2026年\n12月13日",
+        "time": "13：30",
+        "name": "おもちゃのダイコクヤ 高柳本店",
+        "location": "",
+        "type": "G3大会（レギュラー/6～12歳限定）",
+        "fee": "",
+        "capacity": "定員数 32名",
+        "eligibility": "",
+        "address": "三重県伊勢市曽祢1-12-19",
+        "tel": "0596-28-3460",
+        "entry": "",
+        "detailTitle": "お知らせ",
+        "details": "参加受付は当日13時30分より行います。受付が終わり次第開始いたしますので、受付時間に遅れないよう、ご来店ください。",
+        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=55400"
     },
     {
         "date": "2026年\n12月13日",
@@ -14386,6 +14386,22 @@
     {
         "date": "2026年\n12月27日",
         "time": "14：00",
+        "name": "大阪ベイ道場　ASAからBANまで　1BEY CUP　③",
+        "location": "DBAS Project 1階　DBAS STUDIO　(大阪ベイ道場)",
+        "type": "アンバサダーイベント（）",
+        "fee": "参加費：400円(施設利用料として)",
+        "capacity": "定員数 12名",
+        "eligibility": "参加資格：オープンクラス",
+        "address": "大阪府大阪市旭区高殿4-18-11",
+        "tel": "",
+        "entry": "当日受付：あり",
+        "detailTitle": "参加方法",
+        "details": "12名　2時間枠\nTwiPlaの該当ページから事前受付にて参加申し込みをしてください。\nhttps://twipla.jp/users/DBASprojec\n参加申請にはX(旧Twitter)のアカウントが必要です。\n参加申請後、@DBASProjec にフォロー申請して下さい。\n緊急時等チャットにて連絡が取れる手段とする為ですのでご理解ください。\n当日受付は事前受付にて空き枠がある場合に限ります。\n参加される前にTwiPlaのイベントページにて確認してください。\nイベント主催者は日本語しか会話できません。\nイベント中の会話に翻訳機などを用いることで進行の妨げとなってしまう為、海外からの参加の方は、日本語で会話できる方のみ参加申請して頂きます様お願いします。\nTwiPlaへの参加する申請の際、ご家族で参加される場合コメント欄に、大人〇名、子供〇名と書いてください。\n受付は先着順としますので、処理の関係で、定員オーバーになっていた際、参加をお断りする場合がございます。\nその際はチャットにてお知らせすると共に、興味ありに受付を移動操作いたしますので、定員間際でお申込みいただいた方は当日迄に必ずご確認ください。\n※一日に獲得できるアプリの参加賞は3回まで、となっていますので、他の時間帯を含め連続して参加して頂く場合参加賞は読み込む事が出来ません。\n※入賞者の景品は回数制限はありません。",
+        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=59375"
+    },
+    {
+        "date": "2026年\n12月27日",
+        "time": "14：00",
         "name": "ヤマダデンキ Tecc LIFE SELECT 盛岡本店",
         "location": "",
         "type": "連勝バトル",
@@ -14430,22 +14446,6 @@
         "detailTitle": "お知らせ",
         "details": "※参加は6～12歳限定です\n※開催日時など変更になる場合がございます。予めご了承ください。",
         "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=56285"
-    },
-    {
-        "date": "2026年\n12月27日",
-        "time": "14：00",
-        "name": "大阪ベイ道場　ASAからBANまで　1BEY CUP　③",
-        "location": "DBAS Project 1階　DBAS STUDIO　(大阪ベイ道場)",
-        "type": "アンバサダーイベント（）",
-        "fee": "参加費：400円(施設利用料として)",
-        "capacity": "定員数 12名",
-        "eligibility": "参加資格：オープンクラス",
-        "address": "大阪府大阪市旭区高殿4-18-11",
-        "tel": "",
-        "entry": "当日受付：あり",
-        "detailTitle": "参加方法",
-        "details": "12名　2時間枠\nTwiPlaの該当ページから事前受付にて参加申し込みをしてください。\nhttps://twipla.jp/users/DBASprojec\n参加申請にはX(旧Twitter)のアカウントが必要です。\n参加申請後、@DBASProjec にフォロー申請して下さい。\n緊急時等チャットにて連絡が取れる手段とする為ですのでご理解ください。\n当日受付は事前受付にて空き枠がある場合に限ります。\n参加される前にTwiPlaのイベントページにて確認してください。\nイベント主催者は日本語しか会話できません。\nイベント中の会話に翻訳機などを用いることで進行の妨げとなってしまう為、海外からの参加の方は、日本語で会話できる方のみ参加申請して頂きます様お願いします。\nTwiPlaへの参加する申請の際、ご家族で参加される場合コメント欄に、大人〇名、子供〇名と書いてください。\n受付は先着順としますので、処理の関係で、定員オーバーになっていた際、参加をお断りする場合がございます。\nその際はチャットにてお知らせすると共に、興味ありに受付を移動操作いたしますので、定員間際でお申込みいただいた方は当日迄に必ずご確認ください。\n※一日に獲得できるアプリの参加賞は3回まで、となっていますので、他の時間帯を含め連続して参加して頂く場合参加賞は読み込む事が出来ません。\n※入賞者の景品は回数制限はありません。",
-        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=59375"
     },
     {
         "date": "2026年\n12月27日",
@@ -24018,22 +24018,6 @@
     {
         "date": "2027年\n1月10日",
         "time": "14：30",
-        "name": "トイショップみずの",
-        "location": "",
-        "type": "G3大会（オープン/6歳以上）",
-        "fee": "",
-        "capacity": "定員数 8名",
-        "eligibility": "",
-        "address": "滋賀県高島市今津町名小路1-1-12",
-        "tel": "0740-22-2457",
-        "entry": "",
-        "detailTitle": "お知らせ",
-        "details": "定員オーバーの時は抽選になる場合があります。",
-        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=55263"
-    },
-    {
-        "date": "2027年\n1月10日",
-        "time": "14：30",
         "name": "新春マン族CUP 2027 新春最強コンビ決定戦！",
         "location": "関市西部ふれあいセンター　多目的室",
         "type": "アンバサダーイベント/タッグ戦（オープン/6歳以上）",
@@ -24046,6 +24030,22 @@
         "detailTitle": "参加方法",
         "details": "《事前受付》 エントリーフォーム『https://gifu-bey.github.io/bey-entry/』にて事前受付を行います。\n事前受付開始日時:12月20日18:00〜\nご不明な点などございましたら、Xにて『ソラムツ(@sora_mutu)』にDMお願いします。\n《当日受付》\n空きがあれば当日受付で参加できます。\n（受付時間:大会開始10分前まで）",
         "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=60245"
+    },
+    {
+        "date": "2027年\n1月10日",
+        "time": "14：30",
+        "name": "トイショップみずの",
+        "location": "",
+        "type": "G3大会（オープン/6歳以上）",
+        "fee": "",
+        "capacity": "定員数 8名",
+        "eligibility": "",
+        "address": "滋賀県高島市今津町名小路1-1-12",
+        "tel": "0740-22-2457",
+        "entry": "",
+        "detailTitle": "お知らせ",
+        "details": "定員オーバーの時は抽選になる場合があります。",
+        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=55263"
     },
     {
         "date": "2027年\n1月10日",
