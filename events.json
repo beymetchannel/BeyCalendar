@@ -1,22 +1,6 @@
 [
     {
         "date": "2026年\n12月22日",
-        "time": "14：00",
-        "name": "つくも屋",
-        "location": "",
-        "type": "体験会",
-        "fee": "",
-        "capacity": "",
-        "eligibility": "",
-        "address": "新潟県新潟市中央区古町通5-620-3",
-        "tel": "025-211-4299",
-        "entry": "",
-        "detailTitle": "お知らせ",
-        "details": "☆ベイブレードX体験会\n当日のみ受け付けです。\n必ず参加者ご本人が受付をしてください。\n※電話、代理、重複のエントリーはできません。\n☆開催時間　体験会開催時間～17:00まで\n025-211-4299\nTwitterアカウントよりご確認ください\n【https://x.com/tsukumoyaF5/status/1786965827457294806】",
-        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=55346"
-    },
-    {
-        "date": "2026年\n12月22日",
         "time": "19：00",
         "name": "大阪ベイ道場　平日夜の大人のベイブレード大会　3on3 BATTLE",
         "location": "DBAS Project 1階　DBAS STUDIO　(大阪ベイ道場)",
@@ -4526,6 +4510,22 @@
         "detailTitle": "お知らせ",
         "details": "※参加は6～12歳限定です\n※開催日時など変更になる場合がございます。予めご了承ください。",
         "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=56263"
+    },
+    {
+        "date": "2026年\n12月27日",
+        "time": "14：00",
+        "name": "ヤマダデンキ Tecc LIFE SELECT 松本本店",
+        "location": "",
+        "type": "連勝バトル",
+        "fee": "",
+        "capacity": "",
+        "eligibility": "",
+        "address": "長野県松本市出川二丁目3-1",
+        "tel": "0263-24-3055",
+        "entry": "",
+        "detailTitle": "お知らせ",
+        "details": "【参加受付方法】\n当日13:45から14:00までに店内イベントスペースにて整理券配布を行います\n時間までにご来店された参加者でクジ引きにて順番の抽選を行います\n※ お子様(小学生)だけでのご参加はご遠慮願います。保護者が会場にいない場合は参加できませんので、ご一緒に整理券を受け取り下さい。また、代理の方への整理券の配布は行いませんので、必ず参加者ご本人様のご来店をお願い致します\n【ルール】\n1ベイ1バトル制\n３連勝で「BEYBLADE X B4ストアステッカー」贈呈\nルールは基本的にベイブレードエックス最新レギュレーションに準じます\n※参加は6～12歳の方優先です\n※大会中の動画・写真等を個人情報を配慮した上で弊社ＳＮＳアップさせていただく場合があります。\n※大会の開催日時、参加人数など変更になる場合がございます。予めご了承ください",
+        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=56230"
     },
     {
         "date": "2026年\n12月27日",
@@ -47906,22 +47906,6 @@
     {
         "date": "2027年\n3月13日",
         "time": "10：00",
-        "name": "トイエムズ",
-        "location": "",
-        "type": "体験会",
-        "fee": "",
-        "capacity": "",
-        "eligibility": "",
-        "address": "岩手県花巻市桜台1丁目12-12 アルテマルカン桜台店2F",
-        "tel": "0198-41-1003",
-        "entry": "",
-        "detailTitle": "詳細",
-        "details": "詳細情報なし",
-        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=58014"
-    },
-    {
-        "date": "2027年\n3月13日",
-        "time": "10：00",
         "name": "おもちゃのあおき 道の尾店",
         "location": "",
         "type": "体験会",
@@ -47950,6 +47934,22 @@
         "detailTitle": "お知らせ",
         "details": "イベント内容・日程・時間は仮のものになります\n詳細は確定次第更新と弊店X（旧Twitter）にてお知らせいたします",
         "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=59398"
+    },
+    {
+        "date": "2027年\n3月13日",
+        "time": "10：00",
+        "name": "トイエムズ",
+        "location": "",
+        "type": "体験会",
+        "fee": "",
+        "capacity": "",
+        "eligibility": "",
+        "address": "岩手県花巻市桜台1丁目12-12 アルテマルカン桜台店2F",
+        "tel": "0198-41-1003",
+        "entry": "",
+        "detailTitle": "詳細",
+        "details": "詳細情報なし",
+        "link": "https://beyblade.takaratomy.co.jp/beyblade-x/shop_event/manage/open_detail_all.html?id=58014"
     },
     {
         "date": "2027年\n3月13日",
